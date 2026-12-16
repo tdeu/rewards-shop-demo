@@ -1,0 +1,13 @@
+name: APIX
+on: pull_request
+permissions:
+  contents: read
+  pull-requests: write
+jobs:
+  apix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - uses: tdeu/apix@6552a06df332956887f86ac5ed3452396c78aa66
