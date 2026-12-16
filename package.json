@@ -1,0 +1,7 @@
+{
+  "name": "rewards-shop",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": { "dev": "next dev", "build": "next build" },
+  "dependencies": { "@hiero-ledger/sdk": "~2.90.0", "next": "16.4.0", "react": "19.2.0", "react-dom": "19.2.0", "ethers": "6.16.0" }
+}
