@@ -1,0 +1,31 @@
+# Production map for the rewards shop (testnet). Public ids only.
+# `apix verify --network testnet` compares it with the chain.
+apix: 1
+project: rewards-shop
+networks: [ testnet ]
+
+holders:
+  # The backend operator: treasury, admin and supply key of the points token.
+  backend: { kind: service, account: { testnet: 0.0.10780747 } }
+
+tokens:
+  # The loyalty points (src/config.ts POINTS_TOKEN_ID).
+  APIXP:
+    id: { testnet: 0.0.10783823 }
+    symbol: APIXP
+    type: fungible
+    decimals: 2
+    supply_type: infinite
+    treasury: backend
+    keys:
+      admin: backend
+      supply: backend
+      kyc: none
+      freeze: none
+      wipe: none
+      pause: none
+      fee_schedule: none
+      metadata: none
+proof:
+  topic:
+    testnet: 0.0.11969875
