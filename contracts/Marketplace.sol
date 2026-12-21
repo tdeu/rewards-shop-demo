@@ -3,7 +3,7 @@ pragma solidity ^0.8.28;
 
 /// Customers pay in HBAR to unlock a reward pack.
 contract Marketplace {
-    uint256 public constant PRICE = 25 ether;
+    uint256 public constant PRICE = 25 * 1e8;
     address public immutable owner;
 
     error IncorrectPayment(uint256 expected, uint256 sent);
